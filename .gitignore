@@ -1,0 +1,13 @@
+# Firebase credentials
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS, editor, and archive files
+.DS_Store
+Thumbs.db
+.vscode/
+*.zip
